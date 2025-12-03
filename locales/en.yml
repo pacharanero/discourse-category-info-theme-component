@@ -1,0 +1,6 @@
+en:
+  theme_metadata:
+    description: A theme component to display details about a Category - who can see
+      it, whether you can reply or create here, and more.
+    settings:
+      example_setting: A description of a setting.
